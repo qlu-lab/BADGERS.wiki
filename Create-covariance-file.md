@@ -1,0 +1,1 @@
+How to create covariance file for traits
