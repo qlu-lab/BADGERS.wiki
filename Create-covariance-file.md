@@ -4,7 +4,7 @@ This page represent how to create covariance files for traits other than biobank
 
 The code for generating database files would be:
 <pre>
---python BADGERS_db.py
+--python BADGERS_cov.py
 --input_file /trait_name.txt
 --model_db_path /db
 --covariance /covariance
