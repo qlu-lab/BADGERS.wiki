@@ -14,5 +14,5 @@ python BADGERS.py \
 --pvalue_column Pvalue \
 --beta_column Beta \
 --output_file /test_result/test1.csv \
---db_name sample_output/test1.csv
+--db_name /sample_output/test1.csv
 </pre>
