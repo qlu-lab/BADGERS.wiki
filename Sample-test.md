@@ -5,13 +5,14 @@ This is the fundamental test for user to see whether user can use BADGERS succes
 
 <pre>
 python BADGERS.py \
---model_db_path /50_trait_filter_db \
---covariance /z/Comp/lu_group/Members/dyan/MetaXcan-master/software/data/UKbiobank_updated/cov \
---gwas_path /z/Comp/lu_group/GWAS/AD/Data/epad_subtypes_cc_gwas_meta_results/epad_lan_cc_metal_results.txt.gz \
---snp_column SNP \
---effect_allele_column Allele1 \
---non_effect_allele_column Allele2 \
+--model_db_path /weight_db \
+--covariance /cov \
+--gwas_path /IGAP_Data_Complete.txt \
+--snp_column MarkerName \
+--effect_allele_column Effect_allele \
+--non_effect_allele_column Non_Effect_allele \
 --pvalue_column Pvalue \
---beta_column Effect \
---output_file /z/Comp/lu_group/Members/dyan/MetaXcan-master/software/data/UKbiobank_updated/endophenotype_filter/epad_lan_cc_metal_results.csv \
---db_name /z/Comp/lu_group/Members/dyan/MetaXcan-master/software/data/UKbiobank_updated/UKbiobank_48sig_inputlist.csv &
+--beta_column Beta \
+--output_file /test_result/test1.csv \
+--db_name sample_output/test1.csv
+</pre>
