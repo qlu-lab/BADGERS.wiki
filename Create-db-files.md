@@ -16,7 +16,7 @@ The code for generating database files would be:
 --db_path /db
 </pre>
 where:
-- *input_file*:\
+- *input_file*:
 
     file containing name of all traits, like:
 <pre>
@@ -25,12 +25,12 @@ where:
   20007_raw
   ...
 </pre>
-- *beta_path*:\
+- *beta_path*:
 
-    folder containing all summary stats files included in input_file\
+    folder containing all summary stats files included in input_file
 
-- *db_path*:\
-    location where generated db file will be saved\
+- *db_path*:
+    location where generated db file will be saved
 
 Reminder: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in beta_path folder we should have a file with name 50_raw.txt
 
