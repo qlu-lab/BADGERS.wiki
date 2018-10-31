@@ -17,7 +17,7 @@ The code for generating database files would be:
 </pre>
 where:
 -*input_file*:\
-    file containing name of all traits, like:\
+    file containing name of all traits, like:
 <pre>
   50_raw
   50_irnt
