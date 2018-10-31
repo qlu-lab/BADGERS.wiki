@@ -30,9 +30,10 @@ where:
     folder containing all summary stats files included in input_file
 
 - *db_path*:
+
     location where generated db file will be saved
 
-Reminder: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in beta_path folder we should have a file with name 50_raw.txt
+### Reminder: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in beta_path folder we should have a file with name 50_raw.txt
 
 
 
