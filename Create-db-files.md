@@ -27,7 +27,7 @@ where:
 </pre>
 - *beta_path*:
 
-    folder containing all summary stats files included in input_file
+    folder containing all summary stats files for traits included in input_file
 
 - *db_path*:
 
