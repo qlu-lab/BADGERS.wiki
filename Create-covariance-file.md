@@ -27,7 +27,7 @@ where:
 
     location where generated covariance file will be saved
 
-*Reminder*: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in db folder we should have a file with name 50_raw.db
+**Reminder**: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in db folder we should have a file with name 50_raw.db
 
 
 
