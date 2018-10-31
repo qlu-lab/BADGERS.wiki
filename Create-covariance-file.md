@@ -1,12 +1,11 @@
-How to create covariance file for traits
-
 This page represent how to create covariance files for traits other than biobank traits
 
-The code for generating database files would be:
+The code for generating covariance files would be:
 <pre>
 --python BADGERS_cov.py
 --input_file /trait_name.txt
 --model_db_path /db
+--input_folder /1KG_phase3
 --covariance /covariance
 </pre>
 where:
@@ -19,11 +18,15 @@ where:
   20007_raw
   ...
 </pre>
-- *beta_path*:
+- *model_db_path*:
 
     folder containing all db files for traits included in input_file
 
-- *db_path*:
+- *input_folder*:
+
+    folder containing 1kg genotype data (provided with folder name 1KG_phase3)
+
+- *covariance*:
 
     location where generated covariance file will be saved
 
