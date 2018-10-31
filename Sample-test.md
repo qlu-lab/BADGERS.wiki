@@ -1,7 +1,7 @@
 Here are some sample test for user to get familiar with all the function of BADGERS. User needs to download the software before test.
 
 ## Test1: marginal analysis with UK-biobank traits
-This is the fundamental test for user to see whether user can use BADGERS successfully in his own computer. User can use following command to see whether they can get the same result as file /sample_output/test1.csv
+This is the fundamental test for user to see whether user can use BADGERS successfully in his own computer. User can use following command to see whether they can get the same result as file /sample_output/test1/test1.csv
 
 <pre>
 python BADGERS.py \
@@ -18,7 +18,7 @@ python BADGERS.py \
 </pre>
 
 ## Test2: multi-variate analysis with UK-biobank traits
-This is the test for user to see whether user can use BADGERS to perform multi-variate analysis. User can use following command to see whether they can get the same result as file /sample_output/test2.csv
+This is the test for user to see whether user can use BADGERS to perform multi-variate analysis. User can use following command to see whether they can get the same result as file /sample_output/test2/test2.csv
 
 <pre>
 python BADGERS_mult.py \
@@ -38,9 +38,9 @@ python BADGERS_mult.py \
 This is the test for user to see whether user can create database file for later analysis. User can use following command to see whether they can get the same result as files in folder /sample_output/test3
 
 <pre>
---python BADGERS_db.py
---input_file /sample_input/test3_trait_name.txt
---beta_path /sample_input/test3_beta_input
+python BADGERS_db.py
+--input_file /sample_input/test3/trait_name.txt
+--beta_path /sample_input/test3/beta_input
 --db_path /test_result/test3
 </pre>
 
@@ -48,9 +48,26 @@ This is the test for user to see whether user can create database file for later
 This is the test for user to see whether user can create covariance file for traits for later analysis. User can use following command to see whether they can get the same result as file /sample_output/test4
 
 <pre>
---python BADGERS_cov.py
---input_file /sample_input/test4_trait_name.txt
---model_db_path /sample_input/test4_db_file.txt
+python BADGERS_cov.py
+--input_file /sample_input/test4/trait_name.txt
+--model_db_path /sample_input/test4/db_file.txt
 --input_folder /1KG_phase3
 --covariance /test_result/test4
+</pre>
+
+## Test5: marginal analysis with non-UK-biobank traits.
+This is the test for user to see whether user can perform analysis with non-UK-biobank traits. User can use db file and covariance file generated in test3 and test4 for this test. User can use following command to see whether they can get the same result as file /sample_output/test5/test5.csv
+
+<pre>
+python BADGERS.py \
+--model_db_path /test_result/test3 \
+--covariance /test_result/test4 \
+--gwas_path /IGAP_Data_Complete.txt \
+--snp_column MarkerName \
+--effect_allele_column Effect_allele \
+--non_effect_allele_column Non_Effect_allele \
+--pvalue_column Pvalue \
+--beta_column Beta \
+--output_file /test_result/test5.csv \
+--db_name /sample_input/test5/test5.csv
 </pre>
