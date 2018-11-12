@@ -1,13 +1,13 @@
 Here are some sample test for user to get familiar with all the function of BADGERS. User needs to download the software before test.
 
 ## Test1: marginal analysis with UK-biobank traits
-This is the fundamental test for user to see whether user can use BADGERS successfully in his own computer. User can use following command to see whether they can get the same result as file sample_output/test1/test1.csv
+This is the fundamental test for user to see whether BADGERS perform correctly in user's own computer. User can use following command to see whether they can get the same result as file sample_output/test1/test1.csv
 
 <pre>
 python BADGERS.py \
---model_db_path UK_Biobank_Round2_1110/weight_db \
---covariance UK_Biobank_Round2_1110/cov \
---gwas_path UK_Biobank_Round2_1110/GWAS.txt \
+--model_db_path UK_Biobank_Round2/weight_db \
+--covariance UK_Biobank_Round2/cov \
+--gwas_path UK_Biobank_Round2/GWAS.txt \
 --snp_column MarkerName \
 --effect_allele_column Effect_allele \
 --non_effect_allele_column Non_Effect_allele \
@@ -18,13 +18,13 @@ python BADGERS.py \
 </pre>
 
 ## Test2: multi-variate analysis with UK-biobank traits
-This is the test for user to see whether user can use BADGERS to perform multi-variate analysis. User can use following command to see whether they can get the same result as file /sample_output/test2/test2.csv
+This is the test for user to see whether user can use BADGERS to perform multi-variate analysis. User can use following command to see whether they can get the same result as file sample_output/test2/test2.csv
 
 <pre>
 python BADGERS_mult.py \
---model_db_path UK_Biobank_Round2_1110/weight_db \
---covariance UK_Biobank_Round2_1110/cov \
---gwas_path UK_Biobank_Round2_1110/GWAS.txt \
+--model_db_path UK_Biobank_Round2/weight_db \
+--covariance UK_Biobank_Round2/cov \
+--gwas_path UK_Biobank_Round2/GWAS.txt \
 --snp_column MarkerName \
 --effect_allele_column Effect_allele \
 --non_effect_allele_column Non_Effect_allele \
@@ -35,12 +35,12 @@ python BADGERS_mult.py \
 </pre>
 
 ## Test3: create db files for traits
-This is the test for user to see whether user can create database file for later analysis. User can use following command to see whether they can get the same result as files in folder /sample_output/test3
+This is the test for user to see whether user can create database file for later analysis. User can use following command to see whether they can get the same result as files in folder sample_output/test3
 
 <pre>
-python BADGERS_db.py
---input_file sample_input/test3/trait_name.txt
---beta_path sample_input/test3/beta_input
+python BADGERS_db.py \
+--input_file sample_input/test3/trait_name.txt \
+--beta_path sample_input/test3/beta_input \
 --db_path test_result/test3
 </pre>
 
