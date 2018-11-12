@@ -45,7 +45,12 @@ python BADGERS_db.py \
 </pre>
 
 ## Test4: create covariance files for traits
-This is the test for user to see whether user can create covariance file for traits for later analysis. User can use following command to see whether they can get the same result as files in folder /sample_output/test4
+This is the test for user to see whether user can create covariance file for traits for later analysis. This step needs 1000 Genomic project phase 3 data. User can download these data throught:
+```
+$ wget ftp://ftp.biostat.wisc.edu/pub/lu_group/BADGERS/1KG_phase3.tar.gz
+$ tar xf 1KG_phase3.tar.gz
+```
+After getting these data, user can use following command to see whether they can get the same result as files in folder /sample_output/test4
 
 <pre>
 python BADGERS_cov.py \
