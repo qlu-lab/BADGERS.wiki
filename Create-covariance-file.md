@@ -1,5 +1,7 @@
 This page represent how to create covariance files for traits other than biobank traits
 
+In order to do this, user needs to first have 1000 Genomic project phase 3 data. User can download these data from 
+
 The code for generating covariance file would be:
 <pre>
 python BADGERS_cov.py \
