@@ -45,13 +45,13 @@ python BADGERS_db.py \
 </pre>
 
 ## Test4: create covariance files for traits
-This is the test for user to see whether user can create covariance file for traits for later analysis. User can use following command to see whether they can get the same result as file /sample_output/test4
+This is the test for user to see whether user can create covariance file for traits for later analysis. User can use following command to see whether they can get the same result as files in folder /sample_output/test4
 
 <pre>
-python BADGERS_cov.py
---input_file sample_input/test4/trait_name.txt
---model_db_path sample_input/test4/db_file.txt
---input_folder 1KG_phase3
+python BADGERS_cov.py \
+--input_file sample_input/test4/trait_name.txt \
+--model_db_path sample_input/test4/db \
+--input_folder 1KG_phase3 \
 --covariance test_result/test4
 </pre>
 
@@ -62,7 +62,7 @@ This is the test for user to see whether user can perform analysis with non-UK-b
 python BADGERS.py \
 --model_db_path test_result/test3 \
 --covariance test_result/test4 \
---gwas_path UK_Biobank_Round2_1110/GWAS.txt \
+--gwas_path UK_Biobank_Round2/GWAS.txt \
 --snp_column MarkerName \
 --effect_allele_column Effect_allele \
 --non_effect_allele_column Non_Effect_allele \
