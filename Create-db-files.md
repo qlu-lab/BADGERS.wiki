@@ -1,7 +1,7 @@
 This page represent how to create db files for traits other than biobank traits
 
 ## Step 1: modify input file format
-In order to create database file, the input summary stats files should hold following columns:
+In order to create database file, the input summary stats file should hold following columns:
 <pre>
 rsid       cho weight   ref_allele eff_allele
 rs7523690  1   0.312477 A          C
@@ -10,10 +10,10 @@ rs28569249 1   0.491725 G          A
 ## Step2: create database files
 The code for generating database files would be:
 <pre>
---python BADGERS_db.py
---input_file /trait_name.txt
---beta_path /beta
---db_path /db
+python BADGERS_db.py \
+--input_file trait_name.txt \
+--beta_path beta \
+--db_path db
 </pre>
 where:
 - *input_file*:
@@ -27,11 +27,11 @@ where:
 </pre>
 - *beta_path*:
 
-    folder containing all summary stats files for traits included in input_file
+    path to folder containing all summary stats files for traits included in trait_name.txt
 
 - *db_path*:
 
-    location where generated db file will be saved
+    path to folder where generated db file will be saved
 
 **Reminder**: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in beta_path folder we should have a file with name 50_raw.txt
 
