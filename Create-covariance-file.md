@@ -1,4 +1,4 @@
-This page represent how to create covariance files for traits other than biobank traits
+This page shows how to create covariance files for traits other than biobank traits
 
 In order to do this, user needs to first have 1000 Genomic project phase 3 data. User can use following command to get these data:
 ```
@@ -25,17 +25,17 @@ where:
 </pre>
 - *model_db_path*:
 
-    path to folder containing all db files for traits included in input_file
+    path to the folder containing all db files for traits included in input_file
 
 - *input_folder*:
 
-    path to folder containing 1kg genotype data (provided with folder name 1KG_phase3)
+    path to the folder containing 1kg genotype data (provided with folder name 1KG_phase3)
 
 - *covariance*:
 
-    path to folder where generated covariance files will be saved
+    path to the folder where generated covariance files will be saved
 
-**Reminder**: input file and beta file should have same name, if in input_file we have a trait with name 50_raw, then in db folder we should have a file with name 50_raw.db
+**Reminder**: input file and beta file should have same file name, if in input_file we have a trait with name 50_raw, then in db folder we should have a file with name 50_raw.db
 
 
 
