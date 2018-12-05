@@ -2,7 +2,7 @@ This page shows how to create covariance files for traits other than biobank tra
 
 In order to do this, user needs to first have 1000 Genomic project phase 3 data. User can use following command to get these data:
 ```
-$ wget ftp://ftp.biostat.wisc.edu/pub/lu_group/BADGERS/1KG_phase3.tar.gz
+$ wget ftp://ftp.biostat.wisc.edu/pub/lu_group/Projects/BADGERS/Data/1KG_phase3.tar.gz
 $ tar xf 1KG_phase3.tar.gz
 ```
 The code for generating covariance file would be:
