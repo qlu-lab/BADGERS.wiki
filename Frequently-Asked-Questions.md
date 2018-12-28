@@ -1,2 +1,3 @@
-1. I've receive the following error message, what should I do?
+1. How much memory do BADGERS require to perform analysis with traits holding SNPs over 1 million?
+
 
